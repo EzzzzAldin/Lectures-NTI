@@ -94,27 +94,27 @@
 // render();
 
 // Stage 4
-const products = ["Laptop", "PS5", "Mouse", "Headphones"];
-let search = "";
+// const products = ["Laptop", "PS5", "Mouse", "Headphones"];
+// let search = "";
 
-const searchInput = document.querySelector("#search-input");
-const searchPreview = document.querySelector("#search-preview");
-const productList = document.querySelector("#product-list");
+// const searchInput = document.querySelector("#search-input");
+// const searchPreview = document.querySelector("#search-preview");
+// const productList = document.querySelector("#product-list");
 
-const render = () => {
-  searchPreview.textContent = `Searching For : ${search}`;
+// const render = () => {
+//   searchPreview.textContent = `Searching For : ${search}`;
 
-  const filterProducts = products.filter((product) => {
-    return product.toLowerCase().includes(search.toLowerCase());
-  });
+//   const filterProducts = products.filter((product) => {
+//     return product.toLowerCase().includes(search.toLowerCase());
+//   });
 
-  productList.innerHTML = "";
-  filterProducts.forEach((product) => {
-    const li = document.createElement("li");
-    li.textContent = product;
-    productList.append(li);
-  });
-};
+//   productList.innerHTML = "";
+//   filterProducts.forEach((product) => {
+//     const li = document.createElement("li");
+//     li.textContent = product;
+//     productList.append(li);
+//   });
+// };
 
 // searchInput.addEventListener("input", (event) => {
 //   console.log(event.target.value);
@@ -122,17 +122,17 @@ const render = () => {
 //   search = event.target.value;
 //   render();
 // });
-searchInput.addEventListener("change", (event) => {
-  search = event.target.value;
-  render();
-});
+// searchInput.addEventListener("change", (event) => {
+//   search = event.target.value;
+//   render();
+// });
 
 // searchInput.addEventListener("focus", (event) => {
 //   console.log(event.target.value);
 // });
 
-searchInput.addEventListener("blur", (event) => {
-  console.log(event.target.value);
-});
+// searchInput.addEventListener("blur", (event) => {
+//   console.log(event.target.value);
+// });
 
-render();
+// render();
