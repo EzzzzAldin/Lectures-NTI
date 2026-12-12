@@ -136,3 +136,102 @@
 // });
 
 // render();
+
+// Stage 5
+// const parent = document.querySelector("#parent");
+// const child = document.querySelector("#child");
+
+// parent.addEventListener("click", (event) => {
+//   console.log("Target:", event.target);
+//   console.log("Current:", event.currentTarget);
+// });
+
+// const products = [
+//   { id: 1, name: "Laptop", price: 120 },
+//   { id: 2, name: "Mouse", price: 50 },
+//   { id: 3, name: "Keyboard", price: 90 },
+// ];
+
+// let cartCount = 0;
+
+// const cartCountElement = document.querySelector("#cart-count");
+// const productList = document.querySelector("#product-list");
+
+// const render = () => {
+//   productList.innerHTML = "";
+
+//   products.forEach((product) => {
+//     const li = document.createElement("li");
+
+//     const productName = document.createElement("span");
+//     productName.textContent = product.name;
+
+//     const price = document.createElement("span");
+//     price.textContent = ` Price: ${product.price}  `;
+
+//     const btnCart = document.createElement("button");
+//     btnCart.textContent = "Add To Cart";
+
+//     btnCart.dataset.action = "add-to-cart";
+//     btnCart.dataset.productId = product.id;
+
+//     li.append(productName, price, btnCart);
+//     productList.append(li);
+//   });
+
+//   cartCountElement.textContent = cartCount;
+// };
+
+// productList.addEventListener("click", (event) => {
+//   const btn = event.target.closest("[data-action= 'add-to-cart']");
+
+//   if (!btn || !productList.contains(btn)) {
+//     return;
+//   }
+
+//   const productId = Number(btn.dataset.productId);
+
+//   const product = products.find((item) => {
+//     return item.id === productId;
+//   });
+
+//   cartCount++;
+
+//   console.log(`${product.name} added To Cart`);
+
+//   render();
+// });
+
+// render();
+
+// Stage 6
+let submittedAsk = null;
+
+const askForm = document.querySelector("#ask-form");
+const confirmation = document.querySelector("#confimation");
+
+const render = () => {
+  if (!submittedAsk) {
+    confirmation.textContent = "";
+    return;
+  }
+
+  confirmation.textContent = `Thank you ${submittedAsk.name} Your Ask Is Submitted`;
+};
+
+askForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  const formData = new FormData(askForm);
+
+  submittedAsk = {
+    name: formData.get("name"),
+    email: formData.get("email"),
+    msg: formData.get("msg"),
+  };
+
+  render();
+  askForm.reset();
+});
+
+render();
