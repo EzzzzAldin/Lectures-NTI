@@ -1,0 +1,223 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+
+:root {
+  --bg: #f1f6ff;
+  --surface: #ffffff;
+  --primary: #087e8b;
+  --primary-dark: #075985;
+  --accent: #10b99a;
+  --ink: #101d40;
+  --muted: #64748b;
+  --border: #e0eaf8;
+  --light-blue: #e8f3ff;
+  --shadow: 0 12px 35px rgba(30, 80, 140, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  padding: 45px 20px;
+  font-family: "Inter", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+}
+
+/* Main Heading */
+h1 {
+  max-width: 1000px;
+  margin: 0 auto 35px;
+  padding: 25px;
+  border-radius: 18px;
+  background: linear-gradient(110deg, var(--primary-dark), #079da9);
+  color: white;
+  text-align: center;
+  font-size: 36px;
+  font-weight: 800;
+  box-shadow: var(--shadow);
+}
+
+/* Sections */
+section {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 35px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 22px;
+  box-shadow: var(--shadow);
+}
+
+/* Product Section */
+section:first-of-type {
+  margin-bottom: 30px;
+}
+
+h2 {
+  margin-bottom: 22px;
+  font-size: 25px;
+  font-weight: 800;
+}
+
+section:first-of-type p {
+  display: inline-block;
+  margin-bottom: 25px;
+  padding: 12px 18px;
+  border-radius: 12px;
+  background: #e0faf3;
+  color: #087e70;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+/* Quantity */
+label {
+  display: inline-block;
+  margin-right: 12px;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+input {
+  width: 110px;
+  padding: 12px;
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  outline: none;
+  font: inherit;
+  font-size: 17px;
+  color: var(--ink);
+  transition: 0.2s ease;
+}
+
+input:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(8, 126, 139, 0.1);
+}
+
+/* Calculate Button */
+button {
+  display: block;
+  width: 100%;
+  max-width: 360px;
+  margin: 25px auto 0;
+  padding: 16px 25px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(110deg, var(--primary), var(--primary-dark));
+  color: white;
+  font: inherit;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: 0.25s ease;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(8, 126, 139, 0.25);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+/* Divider */
+hr {
+  display: none;
+}
+
+/* Order Summary */
+section:last-of-type h2 {
+  margin-bottom: 25px;
+}
+
+section:last-of-type p {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  padding: 15px 18px;
+  border-radius: 12px;
+  background: var(--light-blue);
+  font-size: 17px;
+  font-weight: 600;
+}
+
+section:last-of-type span {
+  color: var(--primary-dark);
+  font-weight: 700;
+}
+
+/* Total */
+h3 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 22px;
+  padding: 20px;
+  border: 1px solid #a9eee0;
+  border-radius: 14px;
+  background: #ddfaf3;
+  color: #087e70;
+  font-size: 23px;
+}
+
+h3 span {
+  font-size: 26px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  body {
+    padding: 25px 15px;
+  }
+
+  h1 {
+    padding: 20px 12px;
+    font-size: 27px;
+  }
+
+  section {
+    padding: 22px 18px;
+    border-radius: 16px;
+  }
+
+  h2 {
+    font-size: 21px;
+  }
+
+  label {
+    margin-bottom: 12px;
+  }
+
+  input {
+    width: 100%;
+  }
+
+  button {
+    max-width: 100%;
+  }
+
+  section:last-of-type p {
+    font-size: 15px;
+  }
+
+  h3 {
+    font-size: 19px;
+  }
+}
+
+[hidden] {
+  display: none !important;
+}
+#cart-message {
+  justify-content: center;
+  background: #ddfaf3;
+  color: #087e70;
+  text-align: center;
+}
